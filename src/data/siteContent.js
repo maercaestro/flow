@@ -8,7 +8,7 @@ export const siteContent = {
   hero: {
     eyebrow: 'Visual Production Intelligence',
     headline: 'We turn vision', emphasis: 'into data.',
-    body: 'A customer joins a queue. A pallet waits at a loading bay. A carton leaves a packing line. FLOW turns visible events into counts and timestamps so you can see where work waits, then use your own operating figures to decide which delay is worth tackling first.',
+    body: 'From the loading bay to the checkout queue, FLOW turns movement into measurable events. See where work waits and decide what to change.',
     primary: 'How FLOW Vision works',
     status: 'Malaysian startup · PING programme participant',
     poster: '/media/counting-demo.jpg', video: '/media/counting-demo.mp4',

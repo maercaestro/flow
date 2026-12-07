@@ -80,3 +80,66 @@ dl{margin:1.4rem 0}dl div{display:flex;justify-content:space-between;align-items
 .use-cases article{border-top:2px solid #239789;padding-top:1rem}
 .use-cases .sector{font-size:.9rem;color:#096c69;font-weight:650}
 .use-cases h3{margin:.5rem 0 .85rem}
+
+/* The marketing page uses warm paper, petroleum blue and the scanner’s green. */
+:root{--ocean:#092f3d;--jade:#087966;--paper:#f8f9f5;color:var(--ocean)}
+header{background:#fffffff5}
+.nav-action,.primary{background:var(--ocean);color:#fff}
+.nav-action:hover,.primary:hover{background:#12574f}
+.btn{border-radius:100px}
+.hero{background:radial-gradient(ellipse at 87% 35%,#d9ebe4,transparent 50%),linear-gradient(120deg,#fcfaf5,#f3f7f2);color:var(--ocean)}
+.hero-grid{grid-template-columns:.89fr 1.11fr;gap:clamp(2rem,4vw,4rem);padding-block:clamp(3.4rem,5.4vw,6rem)}
+.hero .kicker,.kicker{color:var(--jade);font-family:ui-monospace,monospace;font-size:.73rem}
+.hero .kicker span,.kicker span{width:1.8rem;background:#12967d}
+h1{font-size:clamp(3.6rem,5.9vw,6.2rem);letter-spacing:-.067em;line-height:1.01;margin:1.25rem 0}
+h1 em{display:block;color:var(--jade);font-family:Georgia,serif;font-weight:400;font-style:italic;letter-spacing:-.065em}
+.hero-copy{color:#41595d;max-width:34em}
+.demo-link{display:inline-flex;align-items:center;gap:.55rem;font-weight:650;font-size:.9rem;padding:.7rem}
+.demo-link:hover{text-decoration:underline;text-underline-offset:.25em}
+.status{border:0;color:#465f61;margin-top:1.6rem;padding:0;font-size:.74rem}
+.status svg{color:var(--jade)}
+.vision-scene{min-width:0;background:radial-gradient(ellipse at 54% 48%,#214958,#0a2836 72%);color:#f1fbf8;border-radius:22px;overflow:hidden;box-shadow:0 22px 42px -24px #123735a6;border:1px solid #294f59}
+.vision-scene figcaption,.scene-readout{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.9rem 1.3rem}
+.vision-scene figcaption{border-bottom:1px solid #ffffff1c}
+.vision-scene figcaption span,.scene-readout span{display:flex;align-items:center;gap:.6rem}
+.vision-scene figcaption span{font-weight:650}
+.vision-scene figcaption svg,.scene-readout svg{color:#7de5c5}
+.vision-scene small,.scene-readout{font:500 .78rem/1.4 ui-monospace,monospace;color:#c4d9da}
+.scene-view{position:relative;width:100%;aspect-ratio:1.85;overflow:hidden}
+.scene-view canvas{display:block}
+.scene-still{background:center / cover no-repeat url('/media/conveyor-preview.webp')}
+.scene-readout{background:#092734;border-top:1px solid #ffffff20;min-height:55px}
+.scene-readout b{color:#99f6d8;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.scene-readout button{display:grid;place-items:center;color:white;background:#173f49;border:1px solid #53737a;width:34px;height:34px;border-radius:50%}
+.scene-readout button:hover{background:#265761}
+.industry{background:#fff;color:var(--ocean);border-block:1px solid #d9e4df}
+.industry .section{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding-block:1.55rem}
+.industry h2{font-size:1.05rem;letter-spacing:-.02em;max-width:12em;margin:0;text-wrap:initial}
+.industry ul{flex:1;max-width:48rem;gap:1rem;justify-content:space-around}
+.industry li{flex:1;min-height:0;padding:.35rem}
+.industry li img{height:3.4rem;max-width:9.5rem}
+.problem-grid article{border:0;border-top:2px solid #adcac0;border-radius:0;padding:1.4rem .65rem 0 0}
+.problem-grid svg{background:#e6f3ec;box-sizing:content-box;padding:.75rem;border-radius:14px;color:var(--jade)}
+.soft{background:var(--ocean);color:#f4fbf7}
+.soft .kicker{color:#8ce6ca}
+.soft p,.soft details ul{color:#c4d7d7}
+.soft .step,.soft .accordions details{border-color:#31535d}
+.soft .hero-figure{margin-top:2rem;border-radius:14px}
+.soft .hero-screen{aspect-ratio:16/9}
+.use-cases article{background:#f4f6f1;border:1px solid #d7e3dd;border-radius:16px;padding:clamp(1.25rem,2.3vw,2.2rem)}
+.use-cases article:nth-child(2){background:#edf4f6}
+.use-cases article:nth-child(3){background:#faf4e9}
+.use-cases h3{font-size:1.42rem}
+#use-cases + section{border-top:1px solid #dce6e0}
+.contact{background:radial-gradient(ellipse at 90% 90%,#135249,transparent 62%),#092d39}
+.contact .primary{background:#a7efcd;color:#0c3436}
+.contact p{max-width:61ch}
+@media(max-width:760px){
+  .hero-grid{grid-template-columns:1fr;padding-block:2.8rem;gap:2rem}
+  .industry .section{display:block;padding-block:1.35rem}
+  .industry h2{max-width:none;margin-bottom:1rem}
+  .industry li img{height:2.75rem}
+  .vision-scene figcaption,.scene-readout{padding-inline:1rem}
+  .hero .actions{margin-top:1.2rem}
+}
+@media(max-width:420px){.industry ul{gap:.5rem}.industry li{padding:0}.industry li img{max-width:5.3rem}.scene-view{aspect-ratio:1.6}}
