@@ -143,3 +143,6 @@ h1 em{display:block;color:var(--jade);font-family:Georgia,serif;font-weight:400;
   .hero .actions{margin-top:1.2rem}
 }
 @media(max-width:420px){.industry ul{gap:.5rem}.industry li{padding:0}.industry li img{max-width:5.3rem}.scene-view{aspect-ratio:1.6}}
+
+.contact-emails{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.75rem 1.5rem;margin-top:1.5rem}
+.contact-emails a{overflow-wrap:anywhere}

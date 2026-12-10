@@ -67,6 +67,12 @@ export const siteContent = {
   contact: {
     label: 'Contact', title: 'Where does work slow down in your business?',
     text: 'Tell us about one handoff, queue or count your team struggles to explain. We’ll work with you to identify what a camera could observe and what data would help you make a decision.',
-    email: 'abuhuzaifah@flow-ai.biz', button: 'Email FLOW', linkedin: '',
+    email: 'abuhuzaifah@flow-ai.biz',
+    additionalEmails: [
+      'syafri.myunus@flow-ai.biz',
+      'haniff.nasir@flow-ai.biz',
+      'jamalee.bashah@flow-ai.biz',
+    ],
+    button: 'Email FLOW', linkedin: '',
   },
 }

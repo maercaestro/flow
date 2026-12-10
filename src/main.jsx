@@ -65,7 +65,11 @@ function IndustryInterest() {
 
 function App() {
   return <div id="top"><a className="skip" href="#main">Skip to content</a><Header/><main id="main"><Hero/><IndustryInterest/><Problem/><Solution/><UseCases/><FirstConversation/>
-    <section id="contact" className="contact"><div className="wrap section"><Kicker>{c.contact.label}</Kicker><h2>{c.contact.title}</h2><p>{c.contact.text}</p><div className="actions"><a className="btn primary" href={'mailto:' + c.contact.email}><Mail size={18}/>{c.contact.button}</a><a className="email" href={'mailto:' + c.contact.email}>{c.contact.email}</a>{c.contact.linkedin && <a href={c.contact.linkedin}>LinkedIn</a>}</div></div></section>
+    <section id="contact" className="contact"><div className="wrap section"><Kicker>{c.contact.label}</Kicker><h2>{c.contact.title}</h2><p>{c.contact.text}</p><div className="actions"><a className="btn primary" href={'mailto:' + c.contact.email}><Mail size={18}/>{c.contact.button}</a>{c.contact.linkedin && <a href={c.contact.linkedin}>LinkedIn</a>}</div>
+      <ul className="contact-emails">{[c.contact.email, ...c.contact.additionalEmails].map(email =>
+        <li key={email}><a className="email" href={'mailto:' + email}>{email}</a></li>
+      )}</ul>
+    </div></section>
     </main><Footer/></div>
 }
 
